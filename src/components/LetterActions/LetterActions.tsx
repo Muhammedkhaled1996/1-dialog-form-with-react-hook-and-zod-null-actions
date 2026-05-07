@@ -20,31 +20,33 @@ export function LetterActions({ letter }: any) {
 
   return (
     <>
-      <DropdownMenu open={menuOpen} onOpenChange={setMenuOpen}>
-        <DropdownMenuTrigger asChild>
-          <Button variant="ghost" className="h-8 w-8 p-0">
-            <MoreHorizontal className="w-4 h-4" />
-          </Button>
-        </DropdownMenuTrigger>
+      <div className="h-screen w-screen flex justify-center items-center">
+        <DropdownMenu open={menuOpen} onOpenChange={setMenuOpen}>
+          <DropdownMenuTrigger asChild>
+            <Button variant="ghost" className="h-8 w-8 p-0 bg-gray-100 dark:bg-gray-900 hover:bg-gray-200 cursor-pointer ">
+              <MoreHorizontal className="w-4 h-4" />
+            </Button>
+          </DropdownMenuTrigger>
 
-        <DropdownMenuContent align="end">
-          <DropdownMenuItem
-            onClick={(e) => {
-              e.preventDefault();
-              setOpen(true);
-              setMenuOpen(false);
-            }}
-          >
-            <FaRegEdit className="ml-2" />
-            تعديل
-          </DropdownMenuItem>
+          <DropdownMenuContent align="end">
+            <DropdownMenuItem
+              onClick={(e) => {
+                e.preventDefault();
+                setOpen(true);
+                setMenuOpen(false);
+              }}
+            >
+              <FaRegEdit className="ml-2" />
+              تعديل
+            </DropdownMenuItem>
 
-          <DropdownMenuItem className="text-red-500">
-            <MdDeleteForever className="ml-2" />
-            حذف
-          </DropdownMenuItem>
-        </DropdownMenuContent>
-      </DropdownMenu>
+            <DropdownMenuItem className="text-red-500">
+              <MdDeleteForever className="ml-2" />
+              حذف
+            </DropdownMenuItem>
+          </DropdownMenuContent>
+        </DropdownMenu>
+      </div>
 
       <LetterForms open={open} setOpen={setOpen} />
     </>

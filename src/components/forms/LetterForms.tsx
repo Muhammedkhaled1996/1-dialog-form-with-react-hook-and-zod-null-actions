@@ -62,7 +62,7 @@ export default function LetterForms({ open, setOpen }: Props) {
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
-      <DialogContent className="sm:max-w-3xl h-3/4 flex flex-col">
+      <DialogContent className="sm:max-w-3xl flex flex-col">
         <form
           onSubmit={handleSubmit(onSubmit)}
           className="flex flex-col h-full"
@@ -74,7 +74,7 @@ export default function LetterForms({ open, setOpen }: Props) {
             </DialogDescription>
           </DialogHeader>
 
-          <div className="flex-1 overflow-y-auto pr-2 mt-4">
+          <div className="-mx-4 no-scrollbar max-h-[75vh] overflow-y-auto px-4 mt-6">
             <div className="flex flex-col gap-3">
               <div className="grid grid-cols-4 gap-4">
                 {/* المشروع */}
