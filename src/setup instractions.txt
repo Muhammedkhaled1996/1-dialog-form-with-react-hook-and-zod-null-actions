@@ -1,0 +1,42 @@
+install packages:
+for table
+
+npm i @tanstack/react-table
+npm i lucide-react
+npx shadcn@latest add button
+npx shadcn@latest add dropdown-menu
+npx shadcn@latest add pagination
+
+2. for form
+
+npm i react-hook-form
+npm i zod
+npm i @hookform/resolvers
+npx shadcn@latest add dialog
+npx shadcn@latest add field
+npx shadcn@latest add textarea
+npx shadcn@latest add button
+npx shadcn@latest add input
+
+
+
+to use table :
+
+      {/* 📊 Table */}
+      <DataTable
+        columns={letterTableColumns}
+        data={data?.data || []}
+        page={data?.meta?.page || 1}
+        totalPages={data?.meta?.totalPages || 1}
+        onPageChange={changePage}
+        isLoading={isLoading}
+      />
+
+to use pagination
+
+
+      <TablePagination
+        onPageChange={onPageChange}
+        page={page}
+        totalPages={totalPages}
+      />
